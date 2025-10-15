@@ -1,0 +1,15 @@
+{
+  "Validuser":{
+    "username": "student",
+    "password": "Password123"
+  },
+  "Invaliduser":{
+    "username": "incorrectUser",
+    "password": "Password1239"
+  },
+  "Msgs":{
+    "sessionsing": "Logged In Successfully",
+    "mainpage": "Test login",
+    "invalid": "Your username is invalid!"
+  }
+}

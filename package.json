@@ -1,0 +1,24 @@
+{
+  "name": "cypress",
+  "version": "1.0.0",
+  "description": "Capacitación de Cypress (Autumation Testing) 👨🏿‍💻👨🏿‍💻",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Merxxotas/estudioCypress.git"
+  },
+  "author": "Brayan Marin Guirales",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Merxxotas/estudioCypress/issues"
+  },
+  "homepage": "https://github.com/Merxxotas/estudioCypress#readme",
+  "devDependencies": {
+    "cypress": "^15.1.0",
+    "cypress-mochawesome-reporter": "^4.0.2",
+    "cypress-xpath": "^2.0.1"
+  }
+}
